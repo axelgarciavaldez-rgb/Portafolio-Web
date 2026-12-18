@@ -44,7 +44,7 @@ export function PortfolioSite({ profile, projects, skills }: PortfolioSiteProps)
         <div className="hero-visual">
           <Image
             src="/creative-workspace.png"
-            alt="Espacio de trabajo creativo con iluminación tecnológica y materiales oscuros"
+            alt="Retrato de perfil de un hombre con traje negro y gafas, de espaldas ante una pared clara"
             fill
             priority
             sizes="(max-width: 800px) 100vw, 48vw"
