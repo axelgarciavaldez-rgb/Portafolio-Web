@@ -1,12 +1,11 @@
-# Portafolio
+# Portafolio profesional
 
-Página web de portafolio profesional. HTML y CSS puros, sin dependencias.
+Portafolio de una sola página construido con Next.js 16. El diseño adapta la estética tecnológica premium de la referencia y mantiene los datos personales y proyectos como campos editables.
 
-## Estructura
+## Contenido editable
 
-- `index.html`: contenido de la página
-- `styles.css`: estilos
+El contenido vive en `.v0-cms/` como archivos Markdown. El dashboard del CMS permite editar el perfil, los proyectos y las habilidades sin modificar los componentes. Para iniciar el dashboard en una instalación local, usa `npx v0-cms start`.
 
-## Ver en local
+## Desarrollo
 
-Abre `index.html` en el navegador.
+Instala las dependencias con `npm install` y ejecuta `npm run dev` para abrir el portafolio en `http://localhost:3000`.
